@@ -7,7 +7,8 @@ This is currently a very early, mostly untested build.
 * Based on the Government of Canada's WET project
 * Responsive
 * Implements visual elements of new look and feel
+* Secondary navigation
 
 ## To be developed
-* Secondary navigation
+* Microsite footer
 * Section search
